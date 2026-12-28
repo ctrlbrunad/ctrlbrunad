@@ -1,9 +1,9 @@
-# ✨ Sobre mim ✨
-
-- 🖥️ Graduada em Sistemas de Informação.
-- 💼 Atualmente atuando como Product Owner na Superintêndencia Estadual de Tecnologia e Comunicação de Rondônia
-- 💻 JS, C#/.NET, Node.js, e DataBases. 
-- 📫 Você pode me contatar em: bruna.dev42@gmail.com
+✨ About Me ✨
+- 🎓 Bachelor's degree in Information Systems.
+- 💼 Currently working as a Product Owner at the State Superintendence of Information Technology and Communication of Rondônia (SETIC/RO), Brazil.
+- 💻 Technical background in JavaScript, C#/.NET, Node.js, and databases.
+- 🚀 Passionate about Product Management, technology, agile methodologies, and building impactful digital solutions.
+- 📫 Reach me at: bruna.dev42@gmail.com
   
 
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bruna-davilaa)
